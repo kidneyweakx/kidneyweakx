@@ -16,20 +16,20 @@
     <path d="M0 0 H3.5" stroke-width="2"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="48s" repeatCount="indefinite"/></path>
   </g>
   <text x="46" y="37" font-family="'Dela Gothic One', 'Hiragino Sans', sans-serif" font-size="15" fill="#f4e8d7">WHEN I COMMIT</text>
-  <text x="334" y="36" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" text-anchor="end" fill="#8f877c">JST · LAST 58</text>
+  <text x="334" y="36" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" text-anchor="end" fill="#8f877c">JST · LAST 55</text>
 
   <g transform="translate(0,58)">
     <text x="24" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" fill="#f4e8d7">MORNING</text>
     <text x="84" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" fill="#8f877c">06-12</text>
     <rect x="128" y="0" width="150" height="10" fill="#26282a"/>
     <rect x="128" y="0" width="0" height="10" fill="#f5d63d">
-      <animate attributeName="width" values="0;47" dur="0.9s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+      <animate attributeName="width" values="0;21" dur="0.9s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
     </rect>
-    <clipPath id="bar0"><rect x="128" y="0" width="47" height="10"/></clipPath>
+    <clipPath id="bar0"><rect x="128" y="0" width="21" height="10"/></clipPath>
     <g clip-path="url(#bar0)"><rect x="88" y="0" width="40" height="10" fill="url(#shine)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;87 0;87 0" keyTimes="0;0.2;1" dur="9s" begin="1.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;61 0;61 0" keyTimes="0;0.2;1" dur="9s" begin="1.4s" repeatCount="indefinite"/>
     </rect></g>
-    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">7<tspan fill="#8f877c" font-size="11" dx="6">12%</tspan></text>
+    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">4<tspan fill="#8f877c" font-size="11" dx="6">7%</tspan></text>
   </g>
   <g transform="translate(0,82)">
     <rect x="12" y="2" width="6" height="6" fill="#3cc8f0"/>
@@ -43,35 +43,35 @@
     <g clip-path="url(#bar1)"><rect x="88" y="0" width="40" height="10" fill="url(#shine)">
       <animateTransform attributeName="transform" type="translate" values="0 0;190 0;190 0" keyTimes="0;0.2;1" dur="9s" begin="2.0s" repeatCount="indefinite"/>
     </rect></g>
-    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">22<tspan fill="#8f877c" font-size="11" dx="6">38%</tspan></text>
+    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">28<tspan fill="#8f877c" font-size="11" dx="6">51%</tspan></text>
   </g>
   <g transform="translate(0,106)">
     <text x="24" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" fill="#f4e8d7">EVENING</text>
     <text x="84" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" fill="#8f877c">18-24</text>
     <rect x="128" y="0" width="150" height="10" fill="#26282a"/>
     <rect x="128" y="0" width="0" height="10" fill="#fc327a">
-      <animate attributeName="width" values="0;115" dur="0.9s" begin="0.38s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+      <animate attributeName="width" values="0;75" dur="0.9s" begin="0.38s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
     </rect>
-    <clipPath id="bar2"><rect x="128" y="0" width="115" height="10"/></clipPath>
+    <clipPath id="bar2"><rect x="128" y="0" width="75" height="10"/></clipPath>
     <g clip-path="url(#bar2)"><rect x="88" y="0" width="40" height="10" fill="url(#shine)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;155 0;155 0" keyTimes="0;0.2;1" dur="9s" begin="2.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;115 0;115 0" keyTimes="0;0.2;1" dur="9s" begin="2.6s" repeatCount="indefinite"/>
     </rect></g>
-    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">17<tspan fill="#8f877c" font-size="11" dx="6">29%</tspan></text>
+    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">14<tspan fill="#8f877c" font-size="11" dx="6">25%</tspan></text>
   </g>
   <g transform="translate(0,130)">
     <text x="24" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" fill="#f4e8d7">NIGHT</text>
     <text x="84" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" fill="#8f877c">00-06</text>
     <rect x="128" y="0" width="150" height="10" fill="#26282a"/>
     <rect x="128" y="0" width="0" height="10" fill="#f4e8d7">
-      <animate attributeName="width" values="0;81" dur="0.9s" begin="0.47s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+      <animate attributeName="width" values="0;48" dur="0.9s" begin="0.47s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
     </rect>
-    <clipPath id="bar3"><rect x="128" y="0" width="81" height="10"/></clipPath>
+    <clipPath id="bar3"><rect x="128" y="0" width="48" height="10"/></clipPath>
     <g clip-path="url(#bar3)"><rect x="88" y="0" width="40" height="10" fill="url(#shine)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;121 0;121 0" keyTimes="0;0.2;1" dur="9s" begin="3.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;88 0;88 0" keyTimes="0;0.2;1" dur="9s" begin="3.2s" repeatCount="indefinite"/>
     </rect></g>
-    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">12<tspan fill="#8f877c" font-size="11" dx="6">21%</tspan></text>
+    <text x="334" y="10" font-family="'DotGothic16', ui-monospace, monospace" font-size="13" text-anchor="end" fill="#f4e8d7">9<tspan fill="#8f877c" font-size="11" dx="6">16%</tspan></text>
   </g>
 
-  <text x="24" y="158" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" fill="#8f877c">last push 02:41 JST</text>
-  <text x="334" y="158" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" text-anchor="end" fill="#8f877c">upd 12-11 14:51</text>
+  <text x="24" y="158" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" fill="#8f877c">last push 15:07 JST</text>
+  <text x="334" y="158" font-family="'DotGothic16', ui-monospace, monospace" font-size="11" text-anchor="end" fill="#8f877c">upd 12-12 14:52</text>
 </svg>
